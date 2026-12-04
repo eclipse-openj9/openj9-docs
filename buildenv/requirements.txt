@@ -73,7 +73,7 @@ mkdocs-material==9.8.0
     # via -r requirements.in
 mkdocs-material-extensions==1.3
     # via mkdocs-material
-packaging==24.2
+packaging==26.3
     # via
     #   mkdocs
     #   mkdocs-macros-plugin
@@ -83,7 +83,7 @@ pathspec==0.11.1
     # via
     #   mkdocs
     #   mkdocs-macros-plugin
-platformdirs==4.3.6
+platformdirs==4.4
     # via mkdocs-get-deps
 pygments==2.20.0
     # via mkdocs-material
