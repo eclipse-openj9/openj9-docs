@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../cr/openj9-logo.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -849,6 +849,17 @@
     <span class="md-ellipsis">
       
         OpenJDK system properties used to initialize some system properties
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#compiler-changes-for-macos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Compiler changes for macOS
       
     </span>
   </a>
@@ -11724,6 +11735,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#compiler-changes-for-macos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Compiler changes for macOS
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -11788,6 +11810,7 @@
 <li><a href="#xl-c-runtime-161010-or-later-required-for-aix-openj9-builds">XL C++ Runtime 16.1.0.10 or later required for AIX OpenJ9 builds</a></li>
 <li><img alt="Start of content that applies to Java 11 (LTS) and later" src="../cr/java11plus.png" /> <a href="#support-for-jdk-flight-recorder-jfr-in-the-vm-for-openjdk-11-and-later-running-on-all-platforms">Support for JDK Flight Recorder (JFR) in the VM for OpenJDK 11 and later running on all platforms</a> <img alt="End of content that applies only to Java 11 and later" src="../cr/java_close.png" /></li>
 <li><a href="#openjdk-system-properties-used-to-initialize-some-system-properties">OpenJDK system properties used to initialize some system properties</a></li>
+<li><a href="#compiler-changes-for-macos">Compiler changes for macOS&reg;</a></li>
 </ul>
 <!--Release 0.50.0 cancelled- ![Start of content that applies to Java 24 and later](cr/java24plus.png) [New JDK 24 features](#new-jdk-24-features) ![End of content that applies to Java 24 and later](cr/java_close.png)-->
 
@@ -11807,6 +11830,9 @@
 <h3 id="openjdk-system-properties-used-to-initialize-some-system-properties">OpenJDK system properties used to initialize some system properties</h3>
 <p>A number of OpenJDK system properties that were not set before are now set. For example, on Windows&trade; the console encoding properties reflect the console charset. The default locale might be different from previous Semeru versions, and is now consistent with OpenJDK behavior. In particular, on macOS&reg; the default locale reflects the control panel settings rather than the environment variable settings. The locale script is set when available.</p>
 <p>Another example is that OpenJDK is now used to initialize the <code>java.io.tmpdir</code> system property. Earlier, the <code>TMPDIR=&lt;directory&gt;</code> environment variable set the value of the <code>java.io.tmpdir</code> property. Because of this change, even if the <code>TMPDIR=&lt;directory&gt;</code> variable is specified, it is ignored when setting the <code>java.io.tmpdir</code> property value. For more information about the <code>TMPDIR</code> variable, see <a href="../env_var/#java-dump-options">Environment variables</a>.</p>
+<h3 id="compiler-changes-for-macos">Compiler changes for macOS</h3>
+<p>macOS x86 64-bit and macOS AArch64 now compiles on minimum macOS 13 with xcode 15.2 and clang 15.0.0.</p>
+<p>For more information, see <a href="../openj9_support/">Supported environments</a>.</p>
 <!--0.50.0 release cancelled ### ![Start of content that applies to Java 24 and later](cr/java24plus.png) New JDK 24 features
 
 The following features are supported by OpenJ9:
@@ -11990,7 +12016,7 @@ Any remaining features that are listed either do not apply to OpenJ9 or are not 
       <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": 2.0}</script>
     
     
-      <script src="../assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../javascripts/oj9.js"></script>
       

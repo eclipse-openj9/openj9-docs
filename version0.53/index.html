@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../cr/openj9-logo.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.0">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -832,17 +832,6 @@
     <span class="md-ellipsis">
       
         The default maximum heap size is automatically adjusted based on the initial heap size
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#compiler-changes-for-macos" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Compiler changes for macOS
       
     </span>
   </a>
@@ -11757,17 +11746,6 @@
   
 </li>
         
-          <li class="md-nav__item">
-  <a href="#compiler-changes-for-macos" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Compiler changes for macOS
-      
-    </span>
-  </a>
-  
-</li>
-        
       </ul>
     </nav>
   
@@ -11833,7 +11811,6 @@
 <li><a href="#offheap-support-is-added-for-the-balanced-gc-policy">Offheap support is added for the <code>balanced</code> GC policy</a></li>
 <li><img alt="Start of content that applies to Java 11 (LTS) and later" src="../cr/java11plus.png" /> <a href="#new-jdk-flight-recorder-jfr-events-are-added-in-this-release">New JDK Flight Recorder (JFR) events are added in this release</a> <img alt="End of content that applies only to Java 11 and later" src="../cr/java_close.png" /></li>
 <li><a href="#the-default-maximum-heap-size-is-automatically-adjusted-based-on-the-initial-heap-size">The default maximum heap size is automatically adjusted based on the initial heap size</a></li>
-<li><a href="#compiler-changes-for-macos">Compiler changes for macOS&reg;</a></li>
 </ul>
 <h2 id="features-and-changes">Features and changes</h2>
 <h3 id="binaries-and-supported-environments">Binaries and supported environments</h3>
@@ -11860,9 +11837,6 @@
 <h3 id="the-default-maximum-heap-size-is-automatically-adjusted-based-on-the-initial-heap-size">The default maximum heap size is automatically adjusted based on the initial heap size</h3>
 <p>If the maximum object heap size is not explicitly set with the <code>-Xmx</code> option and the VM uses the default value of <code>-Xmx</code>, then even if <code>-Xms</code> is greater than <code>-Xmx</code> initially, the VM starts successfully. The VM starts because the default <code>-Xmx</code> value is increased automatically to match <code>-Xms</code>.</p>
 <p>Until the 0.53.0 release, if <code>-Xms</code> was greater than <code>-Xmx</code>, the VM used to fail. For more information, see <a href="../xms/"><code>-Xms</code> / <code>-Xmx</code></a>.</p>
-<h3 id="compiler-changes-for-macos">Compiler changes for macOS</h3>
-<p>macOS x86 64-bit and macOS AArch64 now compiles on minimum macOS 13 with xcode 15.2 and clang 15.0.0.</p>
-<p>For more information, see <a href="../openj9_support/">Supported environments</a>.</p>
 <h2 id="known-problems-and-full-release-information">Known problems and full release information</h2>
 <p>To see known problems and a complete list of changes between Eclipse OpenJ9 v0.51.0 and v0.53.0 releases, see the <a href="https://github.com/eclipse-openj9/openj9/blob/master/doc/release-notes/0.53/0.53.md">Release notes</a>.</p>
 <!-- ==== END OF TOPIC ==== version0.53.md ==== -->
@@ -12018,7 +11992,7 @@
       <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": 2.0}</script>
     
     
-      <script src="../assets/javascripts/bundle.c21346df.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="../javascripts/oj9.js"></script>
       
