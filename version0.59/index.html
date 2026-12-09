@@ -638,10 +638,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#compiler-changes-for-linux" class="md-nav__link">
+  <a href="#compiler-changes-for-linux-and-macos" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Compiler changes for Linux
+        Compiler changes for Linux and macOS
       
     </span>
   </a>
@@ -11736,10 +11736,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#compiler-changes-for-linux" class="md-nav__link">
+  <a href="#compiler-changes-for-linux-and-macos" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Compiler changes for Linux
+        Compiler changes for Linux and macOS
       
     </span>
   </a>
@@ -11852,7 +11852,7 @@
 <li><a href="#binaries-and-supported-environments">New binaries and changes to supported environments</a></li>
 <li><a href="#on-aix-systems-ldr_cntrl-is-set-by-default-and-the-xx-usemediumpagesize-option-is-used-to-control-this-default-setting">On AIX systems, <code>LDR_CNTRL</code> is set by default, and the <code>-XX:[+|-]UseMediumPageSize</code> option is used to control this default setting</a></li>
 <li><a href="#a-signal-handler-optimization-feature-that-was-disabled-on-windows-is-enabled-again">A signal handler optimization feature that was disabled on Windows&trade; is enabled again</a></li>
-<li><a href="#compiler-changes-for-linux">Compiler changes for Linux&reg;</a></li>
+<li><a href="#compiler-changes-for-linux-and-macos">Compiler changes for Linux&reg; and macOS&reg;</a></li>
 <li><img alt="Start of content that applies to Java 8 (LTS)" src="../cr/java8.png" /> <img alt="Start of content that applies to Java 11 (LTS)" src="../cr/java11.png" /> <a href="#glibc-version-is-changed-to-217-on-linux-x86-64-bit-builds-for-openjdk-8-and-11">glibc version is changed to 2.17 on Linux x86 64-bit builds for OpenJDK 8 and 11</a> <img alt="End of content that applies to Java 8 and 11 (LTS)" src="../cr/java_close_lts.png" /></li>
 <li><img alt="Start of content that applies to Java 11 (LTS) and later" src="../cr/java11plus.png" /> <a href="#new-xxstartflightrecording-command-line-option-is-added">New <code>-XX:StartFlightRecording</code> command-line option is added</a> <img alt="End of content that applies to Java 8 and 11 (LTS)" src="../cr/java_close_lts.png" /></li>
 <li><img alt="Start of content that applies to Java 11 (LTS) and later" src="../cr/java11plus.png" /> <a href="#new-jdk-flight-recorder-jfr-events-are-added-in-this-release">New JDK Flight Recorder (JFR) events are added in this release</a> <img alt="End of content that applies only to Java 11 and later" src="../cr/java_close_lts.png" /></li>
@@ -11868,8 +11868,9 @@
 <h3 id="a-signal-handler-optimization-feature-that-was-disabled-on-windows-is-enabled-again">A signal handler optimization feature that was disabled on Windows is enabled again</h3>
 <p>In the <a href="../version0.57/#a-signal-handler-optimization-feature-is-temporarily-disabled">0.57.0 release</a>, on the Windows platform, a signal handler optimization feature was temporarily disabled by default. The feature was disabled because VM crashes were suspected to be related to an interaction between the Windows control flow guard feature and the VM's signal handling mechanism.</p>
 <p>Now the root cause for these VM crashes has been identified and fixed. Therefore, in this release, the disabled signal handler optimization feature is enabled again.</p>
-<h3 id="compiler-changes-for-linux">Compiler changes for Linux</h3>
+<h3 id="compiler-changes-for-linux-and-macos">Compiler changes for Linux and macOS</h3>
 <p>Linux x86 64-bit, Linux on POWER&reg; LE 64-bit, and Linux on IBM Z&reg; 64-bit builds on all OpenJDK versions now use the gcc 14.2 compiler.</p>
+<p>macOS x86 64-bit and macOS AArch64 now compiles on minimum macOS 14 with xcode 15.4 and clang 15.0.0.</p>
 <p>For more information, see <a href="../openj9_support/">Supported environments</a>.</p>
 <h3 id="glibc-version-is-changed-to-217-on-linux-x86-64-bit-builds-for-openjdk-8-and-11"><img alt="Start of content that applies to Java 8 (LTS)" src="../cr/java8.png" /> <img alt="Start of content that applies to Java 11 (LTS)" src="../cr/java11.png" /> glibc version is changed to 2.17 on Linux x86 64-bit builds for OpenJDK 8 and 11</h3>
 <p>For OpenJDK versions 8 and 11, Linux x86 64-bit is now compiled on CentOS 7, modifying the minimum glibc version to 2.17 from 2.12. The VM will fail to start on CentOS 6 from this release onwards. <img alt="End of content that applies to Java 8 and 11 (LTS)" src="../cr/java_close.png" /></p>
