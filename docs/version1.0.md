@@ -35,6 +35,8 @@ Eclipse OpenJ9&trade; release 1.0.0 supports OpenJDK 8, 11, 17, 21, 25, and 27.
 
 Eclipse OpenJ9 graduated from Eclipse incubation and the version is updated from 0.63.0 in the last release to 1.0.0 in this release.
 
+Windows&trade; Server 2016 is out of support and is removed from the list of supported platforms.
+
 To learn more about support for OpenJ9 releases, including OpenJDK levels and platform support, see [Supported environments](openj9_support.md).
 
 ## Known problems and full release information
