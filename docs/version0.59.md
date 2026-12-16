@@ -28,7 +28,7 @@ The following new features and notable changes since version 0.58.0 are included
 - [New binaries and changes to supported environments](#binaries-and-supported-environments)
 - [On AIX systems, `LDR_CNTRL` is set by default, and the `-XX:[+|-]UseMediumPageSize` option is used to control this default setting](#on-aix-systems-ldr_cntrl-is-set-by-default-and-the-xx-usemediumpagesize-option-is-used-to-control-this-default-setting)
 - [A signal handler optimization feature that was disabled on Windows&trade; is enabled again](#a-signal-handler-optimization-feature-that-was-disabled-on-windows-is-enabled-again)
-- [Compiler changes for Linux&reg;](#compiler-changes-for-linux)
+- [Compiler changes for Linux&reg; and macOS&reg;](#compiler-changes-for-linux-and-macos)
 - ![Start of content that applies to Java 8 (LTS)](cr/java8.png) ![Start of content that applies to Java 11 (LTS)](cr/java11.png) [glibc version is changed to 2.17 on Linux x86 64-bit builds for OpenJDK 8 and 11](#glibc-version-is-changed-to-217-on-linux-x86-64-bit-builds-for-openjdk-8-and-11) ![End of content that applies to Java 8 and 11 (LTS)](cr/java_close_lts.png)
 - ![Start of content that applies to Java 11 (LTS) and later](cr/java11plus.png) [New `-XX:StartFlightRecording` command-line option is added](#new-xxstartflightrecording-command-line-option-is-added) ![End of content that applies to Java 8 and 11 (LTS)](cr/java_close_lts.png)
 - ![Start of content that applies to Java 11 (LTS) and later](cr/java11plus.png) [New JDK Flight Recorder (JFR) events are added in this release](#new-jdk-flight-recorder-jfr-events-are-added-in-this-release) ![End of content that applies only to Java 11 and later](cr/java_close_lts.png)
@@ -54,9 +54,11 @@ In the [0.57.0 release](version0.57.md#a-signal-handler-optimization-feature-is-
 
 Now the root cause for these VM crashes has been identified and fixed. Therefore, in this release, the disabled signal handler optimization feature is enabled again.
 
-### Compiler changes for Linux
+### Compiler changes for Linux and macOS
 
 Linux x86 64-bit, Linux on POWER&reg; LE 64-bit, and Linux on IBM Z&reg; 64-bit builds on all OpenJDK versions now use the gcc 14.2 compiler.
+
+macOS x86 64-bit and macOS AArch64 now compiles on minimum macOS 14 with xcode 15.4 and clang 15.0.0.
 
 For more information, see [Supported environments](openj9_support.md).
 

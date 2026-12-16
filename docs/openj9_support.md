@@ -44,19 +44,20 @@ columns will be removed over time.
 
 | OpenJ9 release | Release date  | JDK8 (LTS) | JDK11 (LTS) | JDK17 (LTS) | JDK21 (LTS) |   JDK25 (LTS)  |     JDK26   |   JDK27  |
 |----------------|---------------|------------|-------------|-------------|-------------|----------|---------|----------|
-| 0.57.0         | Jan 2026    |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>         |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>        |  :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |            |           |
-| 0.58.0         | Mar 2026 (1, 2)   |   :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>         |   :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>        |  :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>           |    :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>                           |    :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>           |     :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>       |           |
 | 0.59.0         | Apr 2026   |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>         |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>        |  :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                |           |
-| 0.60.0         | Jul 2026 (1)   |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>         |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>        |  :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                |           |
+| 0.60.0         | Jul 2026   |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>         |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>        |  :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                |           |
 | 0.61.0         | Aug 2026   |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>         |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>        |  :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                |           |
-| 0.62.0         | Sep 2026 (1, 2)   |   :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>         |   :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>        |  :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>           |    :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>                           |    :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>           |   :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>                |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>       |
-| 0.63.0         | Oct 2026 (1)   |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>         |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>        |  :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |   :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>                        |      :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                 |
+| 0.62.0         | Sep 2026 (2)   |   :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>         |   :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>        |  :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>           |    :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>                           |    :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>           |   :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>                |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>       |
+| 0.63.0         | Oct 2026    |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>         |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>        |  :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |   :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>                        |      :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                 |
+| 0.63.1         | Nov 2026    |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>         |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>        |  :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |   :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>                        |      :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                 |
+| 1.0            | Jan 2027 (1) (4)   |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>         |   :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>        |  :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                           |    :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>           |   :fontawesome-solid-xmark:{: .no aria-hidden="true"}<span class="sr-only">no</span>                        |      :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span>                 |
 
 :fontawesome-solid-pencil:{: .note aria-hidden="true"} **Notes:**
 
 1. These future OpenJ9 releases are expected, in line with our support statement.
 2. These OpenJ9 releases are feature releases that support a new OpenJDK release only.
 3. These OpenJ9 releases support a new LTS OpenJDK release only.
+4. Eclipse OpenJ9 has [graduated from incubation](https://blogs.eclipse.org/post/carmen-delgado/eclipse-openj9-graduates-incubation) at the Eclipse Foundation, the version is updated to reflect this.
 
 For any issues or limitations of an Eclipse OpenJ9 release, read the [release notes](https://github.com/eclipse-openj9/openj9/blob/master/doc/release-notes/).
 
@@ -85,18 +86,17 @@ OpenJDK 8 binaries are expected to function on the minimum operating system leve
 | Windows&trade;                              | x32                                                                                  |  x64                                                                                 |
 |-------------------------------------------|--------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
 | Windows 11                                | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
-| Windows Server 2016                       | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 | Windows Server 2019                       | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 | Windows Server 2022                       | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 
 | macOS&reg;                                | x64                                                                                  |
 |-------------------------------------------|--------------------------------------------------------------------------------------|
-| macOS 14                                  | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 | macOS 15                                  | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 
 | AIX&reg;                                  | ppc32                                                                                | ppc64                                                                                |
 |-------------------------------------------|--------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
 | AIX 7.2 TL5                               | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
+| AIX 7.3 TL2                               | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 
 :fontawesome-solid-bell:{: .warn aria-hidden="true"} **Important:** From the 0.51.0 release onwards, AIX OpenJ9 builds require the [XL C++ Runtime 16.1.0.10 or later](https://www.ibm.com/support/pages/fix-list-xl-cc-runtime-aix#161X).
 
@@ -122,18 +122,17 @@ OpenJDK 11 binaries are expected to function on the minimum operating system lev
 | Windows                                   | x64                                                                                  |
 |-------------------------------------------|--------------------------------------------------------------------------------------|
 | Windows 11                                | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
-| Windows Server 2016                       | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 | Windows Server 2019                       | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 | Windows Server 2022                       | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 
 | macOS         | x64                                                                                  | AArch64 (Apple silicon)                                                              |
 |---------------|--------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------:|
-| macOS 14      | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 | macOS 15      | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 
 | AIX                                       | ppc64                                                                                |
 |-------------------------------------------|--------------------------------------------------------------------------------------|
 | AIX 7.2 TL5                               | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
+| AIX 7.3 TL2                               | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 
 :fontawesome-solid-bell:{: .warn aria-hidden="true"} **Important:** From the 0.51.0 release onwards, AIX OpenJ9 builds require the [XL C++ Runtime 16.1.0.10 or later](https://www.ibm.com/support/pages/fix-list-xl-cc-runtime-aix#161X).
 
@@ -159,18 +158,17 @@ OpenJDK 17 binaries are expected to function on the minimum operating system lev
 | Windows                                   | x64                                                                                  |
 |-------------------------------------------|--------------------------------------------------------------------------------------|
 | Windows 11                                | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
-| Windows Server 2016                       | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 | Windows Server 2019                       | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 | Windows Server 2022                       | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 
 | macOS         | x64                                                                                  | AArch64 (Apple silicon)                                                              |
 |---------------|--------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------:|
-| macOS 14      | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 | macOS 15      | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 
 | AIX                                       | ppc64                                                                                |
 |-------------------------------------------|--------------------------------------------------------------------------------------|
 | AIX 7.2 TL5                               | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
+| AIX 7.3 TL2                               | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 
 :fontawesome-solid-bell:{: .warn aria-hidden="true"} **Important:** From the 0.51.0 release onwards, AIX OpenJ9 builds require the [XL C++ Runtime 16.1.0.10 or later](https://www.ibm.com/support/pages/fix-list-xl-cc-runtime-aix#161X).
 
@@ -196,19 +194,18 @@ OpenJDK 21 binaries are expected to function on the minimum operating system lev
 | Windows                                   | x64                                                                                  |
 |-------------------------------------------|--------------------------------------------------------------------------------------|
 | Windows 11                                | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
-| Windows Server 2016                       | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 | Windows Server 2019                       | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 | Windows Server 2022                       | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 
 | macOS         | x64                                                                                  | AArch64 (Apple silicon)                                                              |
 |---------------|--------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------:|
-| macOS 14      | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 | macOS 15      | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 
 
 | AIX                                       | ppc64                                                                                |
 |-------------------------------------------|--------------------------------------------------------------------------------------|
 | AIX 7.2 TL5                               | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
+| AIX 7.3 TL2                               | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 
 :fontawesome-solid-bell:{: .warn aria-hidden="true"} **Important:** From the 0.51.0 release onwards, AIX OpenJ9 builds require the [XL C++ Runtime 16.1.0.10 or later](https://www.ibm.com/support/pages/fix-list-xl-cc-runtime-aix#161X).
 
@@ -234,19 +231,18 @@ OpenJDK 25 and later binaries are expected to function on the minimum operating 
 | Windows                                   | x64                                                                                  |
 |-------------------------------------------|--------------------------------------------------------------------------------------|
 | Windows 11                                | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
-| Windows Server 2016                       | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 | Windows Server 2019                       | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 | Windows Server 2022                       | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 
 | macOS         | x64                                                                                  | AArch64 (Apple silicon)                                                              |
 |---------------|--------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------:|
-| macOS 14      | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 | macOS 15      | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 
 
 | AIX                                       | ppc64                                                                                |
 |-------------------------------------------|--------------------------------------------------------------------------------------|
 | AIX 7.2 TL5                               | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
+| AIX 7.3 TL2                               | :fontawesome-solid-check:{: .yes aria-hidden="true"}<span class="sr-only">yes</span> |
 
 :fontawesome-solid-bell:{: .warn aria-hidden="true"} **Important:** For OpenJDK 25 and later binaries, AIX OpenJ9 builds require the [XL C++ Runtime 17.1.3.0 or later](https://www.ibm.com/support/pages/fix-list-xl-cc-runtime-aix#17130).
 
@@ -266,7 +262,7 @@ The project builds and tests OpenJDK with OpenJ9 on a number of platforms. The o
 | Linux AArch64 64-bit          | CentOS 7.9             | gcc 14.2                              |
 | Windows x86 32-bit            | Windows Server 2019    | Microsoft Visual Studio 2022          |
 | Windows x86 64-bit            | Windows Server 2019    | Microsoft Visual Studio 2022          |
-| macOS x86 64-bit              | macOS 13               | xcode 15.2 and clang 15.0.0           |
+| macOS x86 64-bit              | macOS 14               | xcode 15.4 and clang 15.0.0           |
 | AIX POWER BE 64-bit           | AIX 7.2 TL5            | XL C/C++ 16.1.0.20                    |
 
 ### OpenJDK 11
@@ -278,8 +274,8 @@ The project builds and tests OpenJDK with OpenJ9 on a number of platforms. The o
 | Linux on IBM Z 64-bit         | RHEL 7.9               | gcc 14.2                              |
 | Linux AArch64 64-bit          | CentOS 7.9             | gcc 14.2                              |
 | Windows x86 64-bit            | Windows Server 2019    | Microsoft Visual Studio 2022          |
-| macOS x86 64-bit              | macOS 13               | xcode 15.2 and clang 15.0.0           |
-| macOS AArch64                 | macOS 13               | xcode 15.2 and clang 15.0.0           |
+| macOS x86 64-bit              | macOS 14               | xcode 15.4 and clang 15.0.0           |
+| macOS AArch64                 | macOS 14               | xcode 15.4 and clang 15.0.0           |
 | AIX POWER BE 64-bit           | AIX 7.2 TL5            | XL C/C++ 16.1.0.20                    |
 
 ### OpenJDK 17
@@ -291,8 +287,8 @@ The project builds and tests OpenJDK with OpenJ9 on a number of platforms. The o
 | Linux on IBM Z 64-bit         | RHEL 7.9               | gcc 14.2                              |
 | Linux AArch64 64-bit          | CentOS 7.9             | gcc 14.2                              |
 | Windows x86 64-bit            | Windows Server 2019    | Microsoft Visual Studio 2022          |
-| macOS x86 64-bit              | macOS 13               | xcode 15.2 and clang 15.0.0           |
-| macOS AArch64                 | macOS 13               | xcode 15.2 and clang 15.0.0           |
+| macOS x86 64-bit              | macOS 14               | xcode 15.4 and clang 15.0.0           |
+| macOS AArch64                 | macOS 14               | xcode 15.4 and clang 15.0.0           |
 | AIX POWER BE 64-bit           | AIX 7.2 TL5            | XL C/C++ 16.1.0.20                    |
 
 ### OpenJDK 21
@@ -304,8 +300,8 @@ The project builds and tests OpenJDK with OpenJ9 on a number of platforms. The o
 | Linux on IBM Z 64-bit         | RHEL 7.9               | gcc 14.2                              |
 | Linux AArch64 64-bit          | CentOS 7.9             | gcc 14.2                              |
 | Windows x86 64-bit            | Windows Server 2019    | Microsoft Visual Studio 2022          |
-| macOS x86 64-bit              | macOS 13               | xcode 15.2 and clang 15.0.0           |
-| macOS AArch64                 | macOS 13               | xcode 15.2 and clang 15.0.0           |
+| macOS x86 64-bit              | macOS 14               | xcode 15.4 and clang 15.0.0           |
+| macOS AArch64                 | macOS 14               | xcode 15.4 and clang 15.0.0           |
 | AIX POWER BE 64-bit           | AIX 7.2 TL5            | XL C/C++ 16.1.0.20                    |
 
 ### OpenJDK 25 and later
@@ -317,6 +313,6 @@ The project builds and tests OpenJDK with OpenJ9 on a number of platforms. The o
 | Linux on IBM Z 64-bit         | RHEL 7.9               | gcc 14.2                              |
 | Linux AArch64 64-bit          | CentOS 7.9             | gcc 14.2                              |
 | Windows x86 64-bit            | Windows Server 2019    | Microsoft Visual Studio 2022          |
-| macOS x86 64-bit              | macOS 13               | xcode 15.2 and clang 15.0.0           |
-| macOS AArch64                 | macOS 13               | xcode 15.2 and clang 15.0.0           |
+| macOS x86 64-bit              | macOS 14               | xcode 15.4 and clang 15.0.0           |
+| macOS AArch64                 | macOS 14               | xcode 15.4 and clang 15.0.0           |
 | AIX POWER BE 64-bit           | AIX 7.2 TL5            | Open XL C/C++ 17.1.3.5                |

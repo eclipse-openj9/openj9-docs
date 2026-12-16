@@ -26,7 +26,7 @@ babel==2.12.1
     # via mkdocs-material
 backrefs==5.8
     # via mkdocs-material
-certifi==2026.2.25
+certifi==2026.10.19
     # via requests
 charset-normalizer==2.1.1
     # via requests
@@ -40,7 +40,7 @@ hjson==3.1.0
     # via
     #   mkdocs-macros-plugin
     #   super-collections
-idna==3.15
+idna==3.18
     # via requests
 jinja2==3.1.6
     # via
@@ -69,11 +69,11 @@ mkdocs-get-deps==0.2.0
     # via mkdocs
 mkdocs-macros-plugin==1.5.0
     # via -r requirements.in
-mkdocs-material==9.7.7
+mkdocs-material==9.8.2
     # via -r requirements.in
 mkdocs-material-extensions==1.3
     # via mkdocs-material
-packaging==24.2
+packaging==26.3
     # via
     #   mkdocs
     #   mkdocs-macros-plugin
@@ -83,7 +83,7 @@ pathspec==0.11.1
     # via
     #   mkdocs
     #   mkdocs-macros-plugin
-platformdirs==4.3.6
+platformdirs==4.4.0
     # via mkdocs-get-deps
 pygments==2.20.0
     # via mkdocs-material
@@ -112,7 +112,7 @@ super-collections==0.6.2
     # via mkdocs-macros-plugin
 termcolor==2.2.0
     # via mkdocs-macros-plugin
-urllib3==2.7.0
+urllib3==2.8.0
     # via requests
 watchdog==2.2.1
     # via mkdocs
