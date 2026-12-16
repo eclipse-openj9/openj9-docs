@@ -42,10 +42,13 @@ OpenJ9 supports memory disclaiming, which allows the VM to release physical memo
 
 This feature is enabled by default. It can be disabled with the `-XX:-MemoryDisclaim` option. If both `-XX:+MemoryDisclaim` and `-XX:-MemoryDisclaim` are specified, the option that is specified last takes precedence.
 
+Some preliminary Checkpoint/Restore In Userspace (CRIU) support is available for the memory disclaiming feature. You can specify `-XX:-MemoryDisclaim` post-restore to disable disclaiming on a checkpoint which had disclaiming enabled. However, you cannot enable disclaiming for an application for which this feature was disabled before the checkpoint.
+
 Memory disclaiming is supported only on Linux operating system. On all other operating systems, disclaiming is disabled and this option has no effect.
 
 ## See also
 
+- [CRIU support](criusupport.md)
 - [`-XX:DisclaimDir`](xxdisclaimdir.md)
 
 <!-- ==== END OF TOPIC ==== xxmemorydisclaim.md ==== -->
