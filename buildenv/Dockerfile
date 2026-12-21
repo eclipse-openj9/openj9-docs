@@ -20,7 +20,7 @@
 # SPDX-License-Identifier: EPL-2.0 OR Apache-2.0 OR GPL-2.0-only WITH Classpath-exception-2.0 OR GPL-2.0-only WITH OpenJDK-assembly-exception-1.0
 #
 
-FROM public.ecr.aws/lts/ubuntu:24.04_stable@sha256:b12e7dcde10cebce94273db580ab99550c8d5a2fa29d0ddd2061a90df409b265
+FROM public.ecr.aws/lts/ubuntu:24.04_stable@sha256:f528130bb87ae2c55775462176ce57177008b21d705c54b93964ac915db789fe
 MAINTAINER openj9.bot <openj9.bot@gmail.com>
 
 # Install basic requirementes from APT. Set up for SSH (including SSH login fix to prevent user being logged out), install and setup  virtualenv from pip3
