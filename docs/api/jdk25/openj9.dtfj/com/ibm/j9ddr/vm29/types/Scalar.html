@@ -282,7 +282,9 @@ loadScripts(document, 'script');</script>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>long</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#longValue()" class="member-name-link">longValue</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Answer the long representation of the receiver.</div>
+</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#lt(int)" class="member-name-link">lt</a><wbr>(int&nbsp;parameter)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
@@ -467,6 +469,16 @@ loadScripts(document, 'script');</script>
 <h3>longValue</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">long</span>&nbsp;<span class="element-name">longValue</span>()</div>
+<div class="block"><span class="description-from-type-label">Description copied from class:&nbsp;<code><a href="../j9/DataType.html#longValue()">DataType</a></code></span></div>
+<div class="block">Answer the long representation of the receiver.
+
+Some subclasses represent unsigned types with values that may exceed
+Long.MAX_VALUE (i.e. UDATA, U64). Callers are expected to interpret
+negative return values appropriately.</div>
+<dl class="notes">
+<dt>Specified by:</dt>
+<dd><code><a href="../j9/DataType.html#longValue()">longValue</a></code>&nbsp;in class&nbsp;<code><a href="../j9/DataType.html" title="class in com.ibm.j9ddr.vm29.j9">DataType</a></code></dd>
+</dl>
 </div>
 </section>
 </li>
